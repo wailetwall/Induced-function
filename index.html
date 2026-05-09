@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Индуцированная функция</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Индуцированная функция</h1>
+        <p>Проект по дискретной математике</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+            <h2>Что такое индуцированная функция?</h2>
+
+            <p>
+                Индуцированная функция — функция,
+                которая строится на основе другой функции
+                между множествами или подмножествами.
+            </p>
+
+            <div class="example">
+                <h3>Простой пример:</h3>
+
+                <p>
+                    Пусть функция:
+                </p>
+
+                <p class="formula">
+                    f(x) = x + 1
+                </p>
+
+                <p>
+                    Тогда для подмножества A = {1,2,3}
+                    индуцированная функция создаёт:
+                </p>
+
+                <p>
+                    {2,3,4}
+                </p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Свойства</h2>
+
+            <ul>
+                <li>Создаётся из основной функции</li>
+                <li>Работает с подмножествами</li>
+                <li>Сохраняет связь элементов</li>
+                <li>Используется в теории множеств</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Формула</h2>
+
+            <p class="formula">
+                f(A) = { f(x) | x ∈ A }
+            </p>
+
+            <button onclick="showMeaning()">
+                Показать объяснение
+            </button>
+
+            <div id="meaning"></div>
+        </section>
+
+        <section class="card">
+            <h2>Пример вычисления</h2>
+
+            <p>
+                Пусть:
+            </p>
+
+            <p class="formula">
+                f(x) = 2x
+            </p>
+
+            <p>
+                A = {1,2,3}
+            </p>
+
+            <button onclick="calculateSet()">
+                Вычислить f(A)
+            </button>
+
+            <div id="calcResult"></div>
+        </section>
+
+        <section class="card test">
+            <h2>Мини-тест</h2>
+
+            <p>
+                С чем работает индуцированная функция?
+            </p>
+
+            <button onclick="check('Подмножества')">
+                Подмножества
+            </button>
+
+            <button onclick="check('Матрицы')">
+                Матрицы
+            </button>
+
+            <button onclick="check('Графики')">
+                Графики
+            </button>
+
+            <h3 id="result"></h3>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Выполнила: Садыкова Ирода</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
